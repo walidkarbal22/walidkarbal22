@@ -1,8 +1,6 @@
 # Hi, I'm Walid Karbal 👋
 
 ### Data Science & Statistics Student @ INSEA 🇲🇦
-**Applied Machine Learning · Geospatial AI · Statistical Modeling · Remote Sensing**
-
 I am a Data Science and Statistics student at the **National Institute of Statistics and Applied Economics (INSEA), Morocco**.
 
 I enjoy transforming complex datasets into meaningful insights and building practical applications that combine statistical thinking, machine learning, geospatial analysis, and software engineering.
