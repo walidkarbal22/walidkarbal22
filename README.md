@@ -1,215 +1,74 @@
-# Hi, I'm Walid Karbal 👋
+<div align="center">
 
-### Data Science & Statistics Student @ INSEA 🇲🇦
-I am a Data Science and Statistics student at the **National Institute of Statistics and Applied Economics (INSEA), Morocco**.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,50:1f6feb,100:8957e5&text=Walid%20Karbal&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Math%20%C2%B7%20Machine%20Learning&descAlignY=60&descSize=20&animation=fadeIn" alt="Walid Karbal banner" width="100%"/>
 
-I enjoy transforming complex datasets into meaningful insights and building practical applications that combine statistical thinking, machine learning, coding  and software engineering.
+<a href="https://github.com/walidkarbal22">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Engineering+student+%40+INSEA+%F0%9F%87%B2%F0%9F%87%A6;I+turn+data+into+models+that+work;Math+first.+Code+second.+Ship+always.;Python+%7C+C%2B%2B+%7C+FastAPI+%7C+pandas" alt="Typing animation"/>
+</a>
 
-My main interests include:
+<br/>
 
-- Applied Machine Learning and Predictive Modeling
-- Statistical Inference and Model Validation
-- Geospatial Data Science and Satellite Imagery
-- Environmental Analytics and Climate Technology
-- End-to-End Data Science Applications
+![Data Science](https://img.shields.io/badge/Data_Science-0d1117?style=for-the-badge&logo=jupyter&logoColor=F37626)
+![Mathematics](https://img.shields.io/badge/Mathematics-0d1117?style=for-the-badge&logo=wolframmathematica&logoColor=DD1100)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Competitive Programming](https://img.shields.io/badge/Competitive_Programming-0d1117?style=for-the-badge&logo=codeforces&logoColor=1F8ACB)
+![Kaggle](https://img.shields.io/badge/Kaggle-0d1117?style=for-the-badge&logo=kaggle&logoColor=20BEFF)
+
+</div>
 
 ---
 
-## 🌍 Featured Project — SYMBIOSE-TTA
+## `> whoami`
+
+```python
+class Walid:
+    school   = "INSEA, Rabat (1st year, engineering cycle, data science)"
+    location = "Rabat, Morocco"
+    focus    = ["Data Science", "Mathematics", "Machine Learning",
+                "Competitive Programming", "Kaggle"]
+    stack    = ["Python", "C++", "FastAPI", "pandas", "NumPy", "scikit-learn", "XGBoost"]
+    mindset  = "understand the math, then build it"
+```
+
+## `> toolbox`
 
 <p align="center">
-  <a href="https://github.com/walidkarbal22/symbiose-tta">
-    <img src="https://img.shields.io/badge/PROJECT-SYMBIOSE--TTA-168B50?style=for-the-badge&logo=github&logoColor=white" alt="SYMBIOSE-TTA"/>
-  </a>
-  <a href="https://symbiose-tta.streamlit.app/">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-Open%20Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live application"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,cpp,fastapi,pandas,numpy,sklearn,jupyter,git,github,linux,vscode,docker&theme=dark" alt="Tech stack"/>
 </p>
 
-### AI-Powered Forest Intelligence for the Rif Region of Morocco
+## `> what I'm into`
 
-**SYMBIOSE-TTA** is a geospatial environmental intelligence platform designed to support forest monitoring, aboveground carbon estimation, restoration planning, and environmental project traceability in the Tanger-Tétouan-Al Hoceïma region of Morocco.
-
-It combines multi-source satellite data, machine learning, geospatial analysis, and decision-support tools in an integrated application.
-
-### 🛰️ Data Sources
-
-- **Sentinel-2:** Seasonal vegetation indices and Red-Edge features.
-- **Sentinel-1:** Synthetic Aperture Radar (SAR) features.
-- **SRTM:** Elevation and terrain information.
-- **ESA WorldCover:** Land-cover information.
-- **WorldClim:** Climatic covariates.
-- **Meta 3D Canopy:** Canopy structure information.
-- **NASA GEDI L4B V2:** Reference aboveground biomass density.
-
-### 🤖 Machine Learning
-
-**XGBoost V4 — 30 geospatial and environmental features**
-
-The reference target is derived from GEDI L4B aboveground biomass density (AGBD), converted into aboveground carbon density using the documented IPCC default carbon fraction of 0.47.
-
-Scientific validation includes:
-
-- Five-fold Spatial Block Cross-Validation.
-- Nested spatial calibration for prediction intervals.
-- P10–P90 uncertainty estimation with density-dependent scaling.
-- Out-of-domain and data-quality checks.
-- Model provenance and reproducible metadata.
-
-### 📊 Model Performance
-
-Two distinct evaluation experiments are documented:
-
-| Evaluation | R² | RMSE (t C/ha) | MAE (t C/ha) |
-|---|---:|---:|---:|
-| Archived V4 benchmark | 0.7152 | 5.73 | 3.86 |
-| Reconstructed nested-CV replication | 0.6634 | 6.22 | 4.19 |
-
-The reconstructed nested spatial validation achieved:
-
-- **Independent outer-test interval coverage:** 82.48%
-- **95% block-bootstrap confidence interval:** 80.43%–84.33%
-
-These results come from distinct evaluation runs and should not be interpreted as metrics from the same training experiment.
-
-### 🌳 Vision 2.0 — Six Integrated Modules
-
-| Module | Description |
+| | |
 |---|---|
-| Forest Digital Twin | Indicative geospatial monitoring and parcel intelligence |
-| Fire Risk Assessment | Heuristic assessment of forest fire susceptibility |
-| Carbon Evolution | Observation-based vegetation monitoring |
-| Smart Reforestation | Theoretical restoration scenarios and decision support |
-| Green Carbon Marketplace | Conceptual environmental project marketplace |
-| Smart MRV | Parcel-level monitoring and reporting traceability |
+| **Data Science** | Cleaning, exploring and modelling real data with pandas and NumPy |
+| **Mathematics** | Probability, statistics and inference. The theory behind the models |
+| **Machine Learning** | Gradient boosting, validation done properly, calibrated uncertainty |
+| **Competitive Programming** | Algorithms and data structures in C++ and Python |
+| **Kaggle** | Learning by competing on tabular and prediction problems |
+| **APIs** | Serving models with FastAPI |
 
-**Scientific integrity is a core design principle.**
+## `> featured project`
 
-The platform explicitly distinguishes satellite observations, model estimates, detected changes, theoretical simulations, and field-verified measurements.
+<a href="https://github.com/walidkarbal22/symbiose-tta">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=walidkarbal22&repo=symbiose-tta&theme=github_dark&hide_border=true&border_radius=12" alt="SYMBIOSE-TTA"/>
+</a>
 
-Carbon estimates represent aboveground carbon stock, not total ecosystem carbon. The 300 m spatial layer is an indicative disaggregation of a model supported by 1 km GEDI reference data.
+**SYMBIOSE-TTA**: forest carbon estimation with AI and satellite data. XGBoost model on 30 variables, FastAPI backend, Streamlit app. Built for the Datathon Data-Territoires 2026.
+[Live app](https://symbiose-tta.streamlit.app/) · [Repository](https://github.com/walidkarbal22/symbiose-tta)
 
-The Marketplace is conceptual and non-transactional. The platform does not issue or certify carbon credits.
-
-### 🔗 Explore SYMBIOSE-TTA
-
-<p align="center">
-  <a href="https://github.com/walidkarbal22/symbiose-tta">
-    <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
-  </a>
-  <a href="https://symbiose-tta.streamlit.app/">
-    <img src="https://img.shields.io/badge/Streamlit-Live%20Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live application"/>
-  </a>
-</p>
-
----
-
-## 🛠️ Technical Skills
-
-### Programming & Data Science
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/>
-</p>
-
-### Geospatial & Remote Sensing
-
-<p>
-  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat-square&logo=googleearthengine&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sentinel--1-SAR-003399?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Sentinel--2-Optical-003399?style=flat-square"/>
-  <img src="https://img.shields.io/badge/NASA-GEDI-0B3D91?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Remote%20Sensing-Geospatial%20AI-168B50?style=flat-square"/>
-</p>
-
-### Backend & Application Development
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</p>
-
-### Statistical & Scientific Methods
-
-- Regression and predictive modeling.
-- Statistical inference and hypothesis testing.
-- Cross-validation and spatial validation.
-- Feature engineering and model evaluation.
-- Uncertainty quantification and prediction intervals.
-- Geospatial analysis and environmental monitoring.
-- Reproducible data workflows.
-
----
-
-## 🎯 What Makes My Work Different
-
-I aim to combine three complementary approaches:
-
-**1. Statistical Rigor**
-
-I focus on model evaluation, validation design, uncertainty quantification, and transparent interpretation rather than relying on performance metrics alone.
-
-**2. End-to-End Implementation**
-
-I enjoy building complete solutions, from data acquisition and feature engineering to model development, API integration, interactive applications, and reporting.
-
-**3. Real-World Applications**
-
-I am particularly interested in applying data science to environmental challenges, territorial intelligence, and sustainable development.
-
----
-
-## 📚 Currently Learning & Exploring
-
-- Advanced Machine Learning and Statistical Learning.
-- Spatial Statistics and Geospatial Modeling.
-- Remote Sensing and Earth Observation.
-- Model Interpretability and Uncertainty Estimation.
-- Scalable Data Science Applications.
-
----
-
-## 📊 GitHub Statistics
+## `> stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=walidkarbal22&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Walid's GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=walidkarbal22&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=walidkarbal22&show_icons=true&theme=github_dark&hide_border=true&border_radius=12&bg_color=0d1117" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=walidkarbal22&layout=compact&theme=github_dark&hide_border=true&border_radius=12&bg_color=0d1117" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=walidkarbal22&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=walidkarbal22&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies"/>
 </p>
 
----
+<div align="center">
 
-## 🤝 Let's Connect
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:8957e5,50:1f6feb,100:0d1117&section=footer" alt="footer" width="100%"/>
 
-I am interested in collaborating on projects involving:
-
-- Data Science and Applied Statistics.
-- Geospatial AI and Remote Sensing.
-- Environmental Intelligence.
-- Machine Learning Applications.
-- Data-Driven Decision Support Systems.
-
-Feel free to explore my repositories, try my applications, and connect with me!
-
-<p align="center">
-  <a href="https://github.com/walidkarbal22">
-    <img src="https://img.shields.io/badge/GitHub-walidkarbal22-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
-  </a>
-  <a href="https://github.com/walidkarbal22/symbiose-tta">
-    <img src="https://img.shields.io/badge/Featured%20Project-SYMBIOSE--TTA-168B50?style=for-the-badge&logo=github" alt="Featured project"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>Building with data. Thinking statistically. Solving real-world problems.</i>
-</p>
+</div>
